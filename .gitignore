@@ -1,0 +1,16 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos de PyCharm
+.idea/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Archivos estáticos generados por el mapa (opcional, si no quieres subir las imágenes/csv generados)
+static/
+dataset_vial_lima.csv
+grafo_visualizacion_UPC.png
